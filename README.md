@@ -15,11 +15,13 @@
 
 ### 方式一：Tampermonkey 安装链接
 
-把 `qah5-auto.user.js` 上传到 GitHub Raw 等公开地址后，用这个格式打开即可安装（`#url=` 后是 URL 编码的脚本直链）：
+直接打开下面的链接即可安装：
 
 ```text
-https://www.tampermonkey.net/script_installation.php#url=https%3A%2F%2Fraw.githubusercontent.com%2F<USER>%2Fqah5-auto%2Fmain%2Fqah5-auto.user.js
+https://www.tampermonkey.net/script_installation.php#url=https%3A%2F%2Fraw.githubusercontent.com%2Fejigerim763-bot%2Fqah5-auto%2Fmain%2Fqah5-auto.user.js
 ```
+
+脚本直链：`https://raw.githubusercontent.com/ejigerim763-bot/qah5-auto/main/qah5-auto.user.js`
 
 ### 方式二：手动安装
 
