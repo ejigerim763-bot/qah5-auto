@@ -18,10 +18,22 @@
 直接打开下面的链接即可安装：
 
 ```text
-https://www.tampermonkey.net/script_installation.php#url=https%3A%2F%2Fraw.githubusercontent.com%2Fejigerim763-bot%2Fqah5-auto%2Fmain%2Fqah5-auto.user.js
+https://www.tampermonkey.net/script_installation.php#url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fejigerim763-bot%2Fqah5-auto%40main%2Fqah5-auto.user.js
 ```
 
-脚本直链：`https://raw.githubusercontent.com/ejigerim763-bot/qah5-auto/main/qah5-auto.user.js`
+脚本直链（jsDelivr 镜像，国内可访问）：
+
+```text
+https://cdn.jsdelivr.net/gh/ejigerim763-bot/qah5-auto@main/qah5-auto.user.js
+```
+
+备用直链（任选一个）：
+
+```text
+https://fastly.jsdelivr.net/gh/ejigerim763-bot/qah5-auto@main/qah5-auto.user.js
+https://gh-proxy.com/https://raw.githubusercontent.com/ejigerim763-bot/qah5-auto/main/qah5-auto.user.js
+https://raw.githubusercontent.com/ejigerim763-bot/qah5-auto/main/qah5-auto.user.js
+```
 
 ### 方式二：手动安装
 
