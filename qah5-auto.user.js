@@ -1,6 +1,7 @@
 // ==UserScript==
 // @name         Bai · 智慧树问答(qah5) 自动回答
 // @namespace    bai.qah5.auto
+// @author       Mike
 // @version      1.4.0
 // @description  自动进入答题页 → 按题目关键词生成对应回答 → 每题只提交一次 → 累计 100 次自动停止
 // @match        https://qah5.zhihuishu.com/*
