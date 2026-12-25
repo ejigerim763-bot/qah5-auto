@@ -13,27 +13,25 @@
 
 ## 安装
 
-### 方式一：Tampermonkey 安装链接
+### 方式一：直接打开脚本直链（推荐）
 
-直接打开下面的链接即可安装：
-
-```text
-https://www.tampermonkey.net/script_installation.php#url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fejigerim763-bot%2Fqah5-auto%40main%2Fqah5-auto.user.js
-```
-
-脚本直链（jsDelivr 镜像，国内可访问）：
+在装有 Tampermonkey 的浏览器里直接打开下面的链接，会自动弹出安装界面：
 
 ```text
 https://cdn.jsdelivr.net/gh/ejigerim763-bot/qah5-auto@main/qah5-auto.user.js
 ```
 
-备用直链（任选一个）：
+打不开时换备用链接（任选一个）：
 
 ```text
 https://fastly.jsdelivr.net/gh/ejigerim763-bot/qah5-auto@main/qah5-auto.user.js
+https://gcore.jsdelivr.net/gh/ejigerim763-bot/qah5-auto@main/qah5-auto.user.js
 https://gh-proxy.com/https://raw.githubusercontent.com/ejigerim763-bot/qah5-auto/main/qah5-auto.user.js
-https://raw.githubusercontent.com/ejigerim763-bot/qah5-auto/main/qah5-auto.user.js
 ```
+
+### 方式一点五：Tampermonkey 面板里的“从 URL 安装”
+
+管理面板 → 实用工具 / Utilities → **Install from URL** → 粘贴上面的直链 → 安装。
 
 ### 方式二：手动安装
 
