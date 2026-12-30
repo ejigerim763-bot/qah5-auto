@@ -1,3 +1,6 @@
+# 本脚本仅作学习使用，请勿对有关网站使用，一切后果由使用者自行承担
+
+
 # 智慧树问答（qah5）自动回答脚本
 
 在 `qah5.zhihuishu.com` 课程问答页自动答题的 Tampermonkey 用户脚本，文件为 `qah5-auto.user.js`。作者：Mike。
